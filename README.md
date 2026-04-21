@@ -1,51 +1,55 @@
-# Hi there, I'm Saif El-Feshawy 👋 
-### Software Engineering Student | Problem Solver | AI Orchestrator
+# Hi there, I'm Saif Alfeshawy 👋
 
-<p align="left">
-  <img src="https://img.shields.io/badge/GPA-3.4-blue?style=flat-square&logo=google-scholar" alt="GPA">
-  <img src="https://img.shields.io/badge/University-Helwan%20University-red?style=flat-square" alt="University">
-  <img src="https://img.shields.io/badge/Role-ICPC%20Trainee-orange?style=flat-square" alt="ICPC">
-</p>
+### CS Student & Aspiring Software Engineer
+
+I am a first-year Computer Science & AI student at **Helwan University** (GPA: 3.4), dedicated to building a rigorous technical foundation. I bridge the gap between academic excellence and practical implementation by combining **Mathematics**, **Problem Solving**, and **AI-driven development**.
 
 ---
 
-## 👨‍💻 About Me
-I am a first-year **Computer Science & AI student** at Helwan University. I don't just write code; I strive to build solid architectural foundations. While the world focuses on the surface, I dive deep into the **Fundamentals**.
+### 🛠 My Technical Toolbox
 
-- 🎯 **Core Focus:** Mastering OOP, OOD, and Data Structures using **C++**.
-- 💡 **Philosophy:** "Anything I learn, I must build." I believe in hands-on experience and dissecting technologies to understand their inner workings.
-- 🤖 **AI Strategy:** An **Early Adopter** of AI tools, focusing on integrating them into workflows to boost productivity without losing the engineering touch.
-
----
-
-## 🚀 Technical Arsenal
-- **Languages:** C++, Python (Basic)
-- **Tools & Platforms:** Linux (Ubuntu/GNOME Customization), Docker, n8n (Automation)
-- **Problem Solving:** Active member of the **ICPC community** at Helwan University.
+* **Languages:** `C++` (Proficient), `Python` (Basic)
+* **Software Engineering:** OOP, OOD, Clean Code Standards.
+* **Problem Solving:** Active member of the **ICPC Helwan Community**.
+* **Tools & Automation:** AI-IDEs, n8n (Workflow Automation), Supabase, Git & GitHub.
+* **Soft Skills:** Public Speaking, Technical Writing, Bilingual (Arabic/English - B1/B2).
 
 ---
 
-## 📊 Competitive Programming Stats
-I treat programming as a daily mental sport to sharpen my logic.
-- **Codeforces:** [saif8elfeshawy](https://codeforces.com/profile/saif8elfeshawy) 
-- **LeetCode:** [alfeshawy01](https://leetcode.com/u/alfeshawy01/)
+### 🏆 Competitive Programming Stats
 
-> "Competitive programming is my training ground for analyzing complexity and finding optimal solutions."
-
----
-
-## 🛠️ Current Projects & Learning Path
-- 🏗️ **Building:** Automation workflows using **n8n** and **Docker**.
-- 📚 **Studying:** Advanced Systems Design and AI Integration.
-- 📂 **Exploring:** Customizing Linux environments for the ultimate developer experience.
+| Platform | Handle | Rating / Status |
+| :--- | :--- | :--- |
+| **Codeforces** | [saif8elfeshawy](https://codeforces.com/profile/saif8elfeshawy) | **1180** (Targeting 1200+) |
+| **LeetCode** | [alfeshawy01](https://leetcode.com/u/alfeshawy01/) | Regularly Solving Problems |
 
 ---
 
-## 🔗 Connect with me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN_HERE)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://YOUR_PORTFOLIO_LINK_HERE)
+### 📂 Featured Projects
+
+Check out my latest work in [**Mastering-CPP-Projects**](https://github.com/alfeshawy/Mastering-CPP-Projects):
+* **Ask-Me System:** A modular CLI Q&A system with persistent storage.
+* **Hospital Management:** High-performance queue management using `std::deque`.
+* **Library System:** Inventory tracking with prefix-based searching.
 
 ---
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight" alt="Saif's GitHub Stats" />
-</p>
+
+### 📊 GitHub Activity
+![Saif's GitHub Stats](https://github-readme-stats.vercel.app/api?username=alfeshawy&show_icons=true&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=alfeshawy&layout=compact&theme=tokyonight)
+
+---
+
+### 🎙 Tech & Networking
+* Attended **AI-Everything**, **CU-AI-Nexus**, and **CIT-AI Cairo**.
+* Passionate about staying at the forefront of AI shifts and automation tools.
+
+---
+
+### 📫 Let's Connect!
+* **LinkedIn:** [/in/saif-alfeshawy](https://www.linkedin.com/in/saif-alfeshawy/)
+* **Portfolio:** [alfeshawy.github.io](https://alfeshawy.github.io/portfolio/)
+* **Email:** [saif.alfeshawy@gmail.com](mailto:saif.alfeshawy@gmail.com)
+
+---
+*"Building the foundation today to engineer the future tomorrow."*
