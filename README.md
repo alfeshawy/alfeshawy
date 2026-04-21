@@ -1,55 +1,47 @@
-# Hi there, I'm Saif Alfeshawy 👋
+# Hi, I'm Saif Alfeshawy 👋
 
-### CS Student & Aspiring Software Engineer
-
-I am a first-year Computer Science & AI student at **Helwan University** (GPA: 3.4), dedicated to building a rigorous technical foundation. I bridge the gap between academic excellence and practical implementation by combining **Mathematics**, **Problem Solving**, and **AI-driven development**.
+I am a first-year Computer Science & AI student at **Helwan University** (GPA 3.4). I am passionate about computer science fundamentals and I'm currently focused on building a solid technical base through consistent practice and problem-solving.
 
 ---
 
-### 🛠 My Technical Toolbox
-
-* **Languages:** `C++` (Proficient), `Python` (Basic)
-* **Software Engineering:** OOP, OOD, Clean Code Standards.
-* **Problem Solving:** Active member of the **ICPC Helwan Community**.
-* **Tools & Automation:** AI-IDEs, n8n (Workflow Automation), Supabase, Git & GitHub.
-* **Soft Skills:** Public Speaking, Technical Writing, Bilingual (Arabic/English - B1/B2).
+### 🖋️ About Me
+- 🎓 Currently studying CS & AI to understand how systems work from the ground up.
+- 💻 Building projects in **C++** to master OOP, OOD, and clean code principles.
+- 🏆 Active member of the **ICPC Helwan Community**, practicing competitive programming.
+- 🤖 Interested in exploring AI tools and how they can improve the development workflow.
 
 ---
 
-### 🏆 Competitive Programming Stats
-
-| Platform | Handle | Rating / Status |
-| :--- | :--- | :--- |
-| **Codeforces** | [saif8elfeshawy](https://codeforces.com/profile/saif8elfeshawy) | **1180** (Targeting 1200+) |
-| **LeetCode** | [alfeshawy01](https://leetcode.com/u/alfeshawy01/) | Regularly Solving Problems |
+### 🛠️ Technical Learning Stack
+- **Languages:** C++ (Core Focus), Python (Basic).
+- **Fundamentals:** Data Structures, Object-Oriented Programming (OOP).
+- **Tools:** Git, GitHub, VS Code, and some experience with n8n/Supabase.
 
 ---
 
 ### 📂 Featured Projects
+These are some of the systems I built while learning C++:
 
-Check out my latest work in [**Mastering-CPP-Projects**](https://github.com/alfeshawy/Mastering-CPP-Projects):
-* **Ask-Me System:** A modular CLI Q&A system with persistent storage.
-* **Hospital Management:** High-performance queue management using `std::deque`.
-* **Library System:** Inventory tracking with prefix-based searching.
-
----
-
-### 📊 GitHub Activity
-![Saif's GitHub Stats](https://github-readme-stats.vercel.app/api?username=alfeshawy&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=alfeshawy&layout=compact&theme=tokyonight)
+* **[AskMe CLI](https://github.com/alfeshawy/Mastering-CPP-Projects/tree/main/AskMe):** A command-line Q&A system with file storage.
+* **[Hospital System](https://github.com/alfeshawy/Mastering-CPP-Projects/tree/main/Hospital-System):** A patient management tool focusing on queue logic.
+* **[Library System](https://github.com/alfeshawy/Mastering-CPP-Projects/tree/main/Library-System):** A simple inventory and borrowing system.
 
 ---
 
-### 🎙 Tech & Networking
-* Attended **AI-Everything**, **CU-AI-Nexus**, and **CIT-AI Cairo**.
-* Passionate about staying at the forefront of AI shifts and automation tools.
+### 📈 Profiles & Activity
+<p align="left">
+  <a href="https://codeforces.com/profile/saif8elfeshawy"><img src="https://img.shields.io/badge/Codeforces-1180-blue?style=flat&logo=codeforces" /></a>
+  <a href="https://leetcode.com/u/alfeshawy01/"><img src="https://img.shields.io/badge/LeetCode-Solved-orange?style=flat&logo=leetcode" /></a>
+</p>
 
 ---
 
-### 📫 Let's Connect!
-* **LinkedIn:** [/in/saif-alfeshawy](https://www.linkedin.com/in/saif-alfeshawy/)
-* **Portfolio:** [alfeshawy.github.io](https://alfeshawy.github.io/portfolio/)
-* **Email:** [saif.alfeshawy@gmail.com](mailto:saif.alfeshawy@gmail.com)
+### 📫 Connect with me
+- **LinkedIn:** [in/saif-alfeshawy](https://www.linkedin.com/in/saif-alfeshawy/)
+- **Portfolio:** [alfeshawy.github.io](https://alfeshawy.github.io/)
+- **Email:** saif.alfeshawy@gmail.com
 
 ---
-*"Building the foundation today to engineer the future tomorrow."*
+<div align="center">
+  <i>"Step by step, I’m learning to build better software."</i>
+</div>
